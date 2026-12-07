@@ -23,11 +23,14 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 <img width="1000" height="642" alt="Screenshot 2026-12-07 145025" src="https://github.com/user-attachments/assets/addff882-20eb-41e8-bab6-4965999dc2fc" />
 <img width="1002" height="593" alt="Screenshot 2026-12-07 145036" src="https://github.com/user-attachments/assets/282d52e2-9c52-4d1c-a5e6-8a5a901793c5" />
 8. Select the Extrude tool and extend the circular profile outward by 20 mm to create the front cylindrical projection. 
+
 9. Select the top face of the main block and create a new sketch. Draw a circle with a diameter of 20 mm at the specified position. 
-10.Extrude the circular profile upward by 10 mm to create the top cylindrical projection. 
+10.Extrude the circular profile upward by 10 mm to create the top cylindrical projection.
+   
 11. Create a sketch on the required plane and use the Line tool to draw the upper raised  portion according to the given inclined shape and 45° angle. 
 12. Use the Extrude tool to give the required width to the raised portion and create the upper  sloping block.
-13. Select the top surface near the rear side and create a small rectangular sketch with the  dimensions shown in the reference drawing. 
+    
+14. Select the top surface near the rear side and create a small rectangular sketch with the  dimensions shown in the reference drawing. 
 <img width="1032" height="665" alt="Screenshot 2026-12-07 145046" src="https://github.com/user-attachments/assets/20c594e4-73b8-4e31-b6b3-cd6b7ea34c98" />
 
  So finally we conclude our project by extrude it overall by the given mm. 
